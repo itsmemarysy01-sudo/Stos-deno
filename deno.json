@@ -1,0 +1,7 @@
+{
+  "importMap": "import_map.json",
+  "tasks": {
+    "start": "deno run --allow-net --allow-env main.ts",
+    "setup-webhook": "deno run --allow-net --allow-env scripts/setup-webhook.ts"
+  }
+}
